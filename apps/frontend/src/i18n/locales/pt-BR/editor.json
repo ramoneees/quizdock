@@ -386,7 +386,6 @@
     "numericLegend": "Resposta",
     "decimalsAllowed": "Decimais são permitidos: 3.14, 0.5…",
     "place_ordinal_one": "{{count}}.º",
-    "place_ordinal_many": "{{count}}.º",
     "place_ordinal_other": "{{count}}.º",
     "mediaPosition": {
       "bottom": "Abaixo do texto",

@@ -274,7 +274,7 @@
     "pointsLabel": "Pontos",
     "pointsMode": {
       "standard": "Padrão",
-      "double": "Dobrar",
+      "double": "Dobrada",
       "fixed": "Fixa (sem bónus de velocidade)"
     },
     "optionsLegend": "Opções de resposta",
@@ -386,7 +386,6 @@
     "numericLegend": "Resposta",
     "decimalsAllowed": "Podes usar decimais: 3,14; 0,5…",
     "place_ordinal_one": "{{count}}.º",
-    "place_ordinal_many": "{{count}}.º",
     "place_ordinal_other": "{{count}}.º",
     "mediaPosition": {
       "bottom": "Abaixo do texto",

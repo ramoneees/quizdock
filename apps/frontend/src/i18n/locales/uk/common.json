@@ -6,7 +6,7 @@
   "quizStatus": {
     "draft": "Чернетка",
     "ready": "Готово",
-    "archived": "Архів"
+    "archived": "Архівовано"
   },
   "markdownEditor": {
     "visual": "Візуальний редактор",
