@@ -55,14 +55,14 @@
     "removeTag": "Remover a etiqueta {{tag}}",
     "saveError": "Não foi possível salvar a alteração.",
     "sharedLabel": "Compartilhar com os outros anfitriões da instância",
-    "sharedHelp": "Eles o veem nos quizzes deles, apenas para leitura: podem apresentá-lo sem guardar resultados ou criar a própria cópia a partir dele. Desmarcado, ele continua sendo só seu.",
+    "sharedHelp": "Eles o veem nos quizzes deles, apenas para leitura: podem apresentá-lo sem salvar resultados ou criar a própria cópia a partir dele. Desmarcado, ele continua sendo só seu.",
     "sharedOn": "Compartilhado",
     "sharedOff": "Privado",
     "saving": "Salvando…",
     "saved": "Salvo"
   },
   "broadcast": {
-    "fullCaptureHelp": "Guarda os detalhes das respostas de cada jogador (acompanhamento individual). Ative antes de apresentar.",
+    "fullCaptureHelp": "Mantém os detalhes das respostas de cada jogador (acompanhamento individual). Ative antes de apresentar.",
     "publish": "Publicar (pronto)",
     "presenting": "Iniciando…",
     "present": "Apresentar",
@@ -628,7 +628,7 @@
       "close": "Fechar",
       "search": "Pesquisar por nome, texto alternativo ou crédito",
       "loading": "Carregando…",
-      "empty": "Nada aqui ainda: as mídias em que você faz upload ficam guardadas aqui, para usar novamente.",
+      "empty": "Nada aqui ainda: as mídias em que você faz upload ficam salvas aqui, para usar novamente.",
       "noMatch": "Nenhuma mídia corresponde a esta pesquisa.",
       "pick": "Usar {{name}}",
       "unused": "Não usados",
@@ -750,7 +750,7 @@
   },
   "readOnly": {
     "notice": "Quiz de {{owner}}: você pode lê-lo, mas não alterá-lo.",
-    "presentWithoutResults": "Apresentar\nsem guardar resultados",
+    "presentWithoutResults": "Apresentar\nsem salvar resultados",
     "createFrom": "Criar um quiz\na partir disto",
     "props": {
       "orderShown": "Listadas na ordem certa.",
@@ -765,7 +765,7 @@
     "title_one": "1 etapa para concluir antes de publicar",
     "title_many": "{{count}} etapas para concluir antes de publicar",
     "title_other": "{{count}} etapas para concluir antes de publicar",
-    "description": "Um quiz publicado pode ser apresentado a qualquer momento, então toda pergunta precisa estar completa. Os rascunhos guardam o que você salvar.",
+    "description": "Um quiz publicado pode ser apresentado a qualquer momento, então toda pergunta precisa estar completa. Os rascunhos mantêm o que você salvar.",
     "untitled": "Pergunta sem texto",
     "open": "Abrir"
   },

@@ -39,7 +39,7 @@
     "capture_locked": "O registo integral só pode ser alterado antes de o quiz começar.",
     "options_locked": "Estas opções só podem ser alteradas antes de o quiz começar.",
     "join_url_invalid": "Endereço de convite inválido (esperava-se http(s)://host[:port]).",
-    "archive_quiz_gone": "O quiz foi eliminado enquanto era jogado: terminou sem arquivo.",
+    "archive_quiz_gone": "O quiz foi eliminado enquanto era jogado: terminou sem ficheiro.",
     "locked": "Este lobby já não aceita novos participantes.",
     "open_access_forbidden": "O acesso aberto não é permitido neste servidor.",
     "open_access_guests_only": "No acesso aberto os participantes não têm conta: sem registo pessoal, sem nome retirado de uma conta.",
@@ -155,10 +155,10 @@
     "manager_forbidden": "Um administrador não toma o lugar de anfitrião.",
     "local_only": "Só o modo local tem lugar de anfitrião.",
     "already_host": "Já és anfitrião: não há lugar a tomar.",
-    "locked": "O lugar de anfitrião está bloqueado: introduz novamente a sua frase-senha neste dispositivo.",
+    "locked": "O lugar de anfitrião está bloqueado: introduz novamente a sua frase-passe neste dispositivo.",
     "not_holder": "Este nome não ocupa o lugar: só quem o ocupa pode iniciar sessão novamente.",
-    "wrong_passphrase": "Frase-senha incorreta.",
-    "too_many_attempts": "Demasiadas frases-senha incorretas: tenta de novo dentro de 15 minutos."
+    "wrong_passphrase": "Frase-passe incorreta.",
+    "too_many_attempts": "Demasiadas frases-passe incorretas: tenta de novo dentro de 15 minutos."
   },
   "store": {
     "demo_disabled": "Os modelos não podem ser oferecidos numa instância de demonstração.",

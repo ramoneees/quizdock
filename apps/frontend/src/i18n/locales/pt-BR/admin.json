@@ -490,7 +490,7 @@
     },
     "public": {
       "address": "Esta instância é acessada pela internet, em {{origin}}: não há rede local a configurar. Teste este endereço a partir de um celular em dados móveis e, então, torne-o o endereço do convite.",
-      "access": "Acessível pela internet em modo local: quem tiver o endereço pode ocupar o lugar de anfitrião e apresentar quizzes. Proteja-o com uma senha quando você o ocupar. Não mantenha nada privado nele; contas precisam de um provedor de identidade (AUTH_MODE=oidc).",
+      "access": "Acessível pela internet em modo local: quem tiver o endereço pode ocupar o lugar de anfitrião e apresentar quizzes. Proteja-o com uma frase secreta quando você o ocupar. Não mantenha nada privado nele; contas precisam de um provedor de identidade (AUTH_MODE=oidc).",
       "tokenSet": "ADMIN_TOKEN está definido: a administração web continua fechada para quem não o tiver.",
       "tokenUnset": "Sem ADMIN_TOKEN, a administração web não altera nada depois que a configuração termina."
     },
@@ -832,7 +832,7 @@
     "cssHint": "Um branding/override.css é carregado por último, para o que estas configurações não cobrem."
   },
   "look": {
-    "intro": "Como o aplicativo se apresenta: suas cores, fonte, cantos e os fundos de suas páginas de vitrine. Guardado no banco de dados, alterado apenas aqui. Um quiz nas telas ao vivo mantém o visual do seu próprio tema.",
+    "intro": "Como o aplicativo se apresenta: suas cores, fonte, cantos e os fundos de suas páginas de vitrine. Salvo no banco de dados, alterado apenas aqui. Um quiz nas telas ao vivo mantém o visual do seu próprio tema.",
     "saving": "Salvando…",
     "saved": "Salvo: cada visitante o vê a partir da próxima página que abrir.",
     "reset": "Voltar ao visual do QuizDock",

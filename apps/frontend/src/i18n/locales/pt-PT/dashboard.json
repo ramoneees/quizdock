@@ -125,7 +125,7 @@
       },
       "list": {
         "title": "Multimédia que nada usa",
-        "hint": "Desmarca o que queres manter. Um multimédia voltado a usar desde que esta lista abriu é mantido de qualquer forma.",
+        "hint": "Desmarca o que quiseres manter. Um multimédia usado novamente desde que esta lista foi aberta é mantido de qualquer forma.",
         "summary": "{{picked}} de {{count}} · {{size}}",
         "files": "Ficheiros no disco sem multimédia",
         "filesSummary_one": "{{count}} ficheiro · {{size}}",
@@ -170,7 +170,7 @@
       "addToCatalogNamed": "Adicionar {{name}} aos multimédia globais",
       "scope": "Quais ficheiros",
       "scopeAll": "Todos",
-      "view": "Apresentação",
+      "view": "Mostrar",
       "viewList": "Lista",
       "viewGrid": "Grelha",
       "perPage": "Por página",

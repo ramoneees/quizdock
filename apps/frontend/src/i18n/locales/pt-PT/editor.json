@@ -765,7 +765,7 @@
     "title_one": "1 passo a concluir antes de publicar",
     "title_many": "{{count}} passos a concluir antes de publicar",
     "title_other": "{{count}} passos a concluir antes de publicar",
-    "description": "Um quiz publicado pode ser apresentado a qualquer momento, por isso cada pergunta tem de estar completa. Os rascunhos guardam tudo o que guardares.",
+    "description": "Um quiz publicado pode ser apresentado a qualquer momento, por isso cada pergunta tem de estar completa. Os rascunhos mantêm tudo o que guardares.",
     "untitled": "Pergunta sem texto",
     "open": "Abrir"
   },

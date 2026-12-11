@@ -155,10 +155,10 @@
     "manager_forbidden": "Um administrador não ocupa o lugar de anfitrião.",
     "local_only": "Somente o modo local tem lugar de anfitrião.",
     "already_host": "Você já é um anfitrião: não há lugar a ocupar.",
-    "locked": "O lugar de anfitrião está bloqueado: informe novamente a frase-senha neste dispositivo.",
+    "locked": "O lugar de anfitrião está bloqueado: informe novamente a frase secreta neste dispositivo.",
     "not_holder": "Esse nome não ocupa o lugar: somente quem o ocupa pode fazer login novamente.",
-    "wrong_passphrase": "Frase-senha incorreta.",
-    "too_many_attempts": "Muitas frases-senha incorretas: tente novamente em 15 minutos."
+    "wrong_passphrase": "Frase secreta incorreta.",
+    "too_many_attempts": "Muitas frases secretas incorretas: tente novamente em 15 minutos."
   },
   "store": {
     "demo_disabled": "Modelos não podem ser oferecidos em uma instância de demonstração.",
@@ -253,7 +253,7 @@
     "too_many_quizzes": "Uma seleção comporta no máximo 50 quizzes.",
     "duplicate_quiz": "Um quiz aparece apenas uma vez em uma seleção.",
     "quiz_not_found": "Este quiz não pode ser adicionado: não é seu nem foi compartilhado com você.",
-    "nothing_to_save": "Este lobby não jogou nenhum quiz que você possa guardar em uma seleção."
+    "nothing_to_save": "Este lobby não jogou nenhum quiz que você possa salvar em uma seleção."
   },
   "music": {
     "name_invalid": "O nome de uma configuração tem de 1 a 60 caracteres.",

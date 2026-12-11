@@ -74,7 +74,7 @@
     "banConfirmTitle": "Banir {{nickname}}?",
     "banConfirmDescription": "O jogador é removido de imediato e não poderá regressar com este nome de utilizador durante a duração escolhida.",
     "banConfirm": "Banir",
-    "banDuration": "Duração da proibição",
+    "banDuration": "Duração do banimento",
     "banMinutes": "minutos",
     "participantsTooltip": "Jogadores (remover um jogador)",
     "endTooltip": "Atenção: o lobby será fechado (PIN invalidado, participantes desligados). Isto não pode ser anulado.",
@@ -159,7 +159,7 @@
     "pickerShared": "de {{name}}, nada guardado",
     "renameRoom": "Renomear o lobby",
     "roomNameLabel": "Nome do lobby",
-    "readyCount_one": "Prontos: {{ready}} / {{count}} participante",
+    "readyCount_one": "Pronto: {{ready}} / {{count}} participante",
     "readyCount_many": "Prontos: {{ready}} / {{count}} participantes",
     "readyCount_other": "Prontos: {{ready}} / {{count}} participantes",
     "participantReady": "Pronto",
@@ -234,7 +234,7 @@
       "musicOf": "Música de {{period}}",
       "musicLikeGroup": "Como um período com o próprio som",
       "musicLike": "Como {{period}} ({{file}})",
-      "musicClearWarning": "Remover a música de {{period}} também define como nenhuma os períodos que se lhe seguem: {{periods}}.",
+      "musicClearWarning": "Remover a música de {{period}} também deixa sem música os períodos que se lhe seguem: {{periods}}.",
       "musicClearCancel": "Cancelar",
       "musicClearConfirm": "Remover mesmo assim",
       "musicVolumeOf": "Volume de {{period}}",
@@ -245,7 +245,7 @@
       "musicUnderStepHint": "A 0, a música retira-se: nada cobre um blind test.",
       "musicLikePlain": "Como {{period}}",
       "addAudio": "Adicionar áudio",
-      "musicMutedState": "Música desativada para a sala",
+      "musicMutedState": "Música silenciada para a sala",
       "musicSaved": {
         "proposed": "Proposta",
         "mine": "As minhas definições",
@@ -261,7 +261,7 @@
         "rename": "Renomear “{{name}}”",
         "delete": "Eliminar “{{name}}”",
         "deleteConfirm": "Eliminar “{{name}}”?",
-        "deleteHint": "O lobby mantém a música; a definição sai dos teus lobbies. Os sons ficam na tua biblioteca.",
+        "deleteHint": "O lobby mantém a música; a definição é removida dos teus lobbies. Os sons ficam na tua biblioteca.",
         "deleteOk": "Eliminar"
       }
     },
@@ -299,7 +299,7 @@
     "showSlide": "Mostrar o slide",
     "showPodium": "Mostrar o pódio",
     "reviewBannerTitle": "A rever o {{step}}",
-    "reviewBannerText": "Todos a veem de novo. Nada é reproduzido e não há alteração de pontos; o jogo espera onde estava.",
+    "reviewBannerText": "Todos o veem de novo. Nada é repetido e não há alteração de pontos; o jogo espera onde estava.",
     "stepSlide": "Slide",
     "stepQuestion": "Q{{n}}",
     "pauseNothing": "Nada para pausar neste momento",
@@ -310,7 +310,7 @@
     "motionOn": "Ativado",
     "motionOff": "Desligado",
     "motionOnTooltip": "Os ecrãs deslocam-se entre passos. Clica para os manter imóveis, para um projetor lento.",
-    "motionOffTooltip": "Os ecrãs mudam sem transições. Clica para trazer as transições de volta.",
+    "motionOffTooltip": "Os ecrãs mudam sem transições. Clica para repor as transições.",
     "listed": "Página inicial",
     "listedOn": "Listado",
     "listedOff": "Não listado",
@@ -329,7 +329,7 @@
     "columnActions": "Ações",
     "audienceLanguageLabel": "Idioma da interface",
     "audienceLanguageQuiz": "O idioma de cada quiz",
-    "audienceLanguageHint": "Para a projeção e os telemóveis dos participantes, em todo o lobby (um participante que tenha escolhido o seu próprio idioma mantém-no). O quiz fica no seu próprio idioma: uma turma de línguas joga um quiz em inglês com a interface no seu.",
+    "audienceLanguageHint": "Para a projeção e os telemóveis dos participantes, em todo o lobby (um participante que tenha escolhido o seu próprio idioma mantém-no). O quiz fica no seu próprio idioma: uma turma de línguas joga um quiz em inglês com a interface no seu próprio idioma.",
     "chooseQuiz": "Escolhe o quiz",
     "chooseQuizTooltip": "Escolhe o quiz que o lobby joga a seguir: os participantes ficam",
     "chooseQuizDescription": "Os participantes ficam no lobby; o quiz começa por si só quando todos estiverem prontos, ou após 30 s.",
@@ -436,7 +436,7 @@
     "podiumScore": "— {{score}} pts",
     "thanks": "Obrigado por jogares!",
     "correct": "Certo!",
-    "wrong": "Falhou",
+    "wrong": "Falhaste",
     "points": "+{{points}} pontos",
     "answersRevealed": "Respostas reveladas…",
     "yourRankShort": "A tua classificação:",
@@ -589,7 +589,7 @@
       "hint": "Basta o PIN e um nome de utilizador, sem conta. Sem acompanhamento pessoal."
     },
     "remember": "Memorizar a minha escolha",
-    "rememberHint": "Os próximos lançamentos usá-la-ão sem perguntar. Altera-a em A minha conta."
+    "rememberHint": "Os próximos lançamentos vão usá-la sem perguntar. Altera-a em A minha conta."
   },
   "room": {
     "standingsTitle": "Classificação do lobby",
@@ -619,7 +619,7 @@
       "ui": "Interface"
     },
     "muteBus": "Silenciar {{bus}}",
-    "unmuteBus": "Ativar {{bus}}"
+    "unmuteBus": "Reativar {{bus}}"
   },
   "selection": {
     "title": "Seleção: {{name}}",

@@ -23,7 +23,7 @@
   "questionCount_other": "{{count}} perguntas",
   "edit": "Editar",
   "present": "Apresentar",
-  "presentWithoutResults": "Apresentar\nsem guardar resultados",
+  "presentWithoutResults": "Apresentar\nsem salvar resultados",
   "running_one": "{{count}} lobby aberto",
   "running_many": "{{count}} lobbies abertos",
   "running_other": "{{count}} lobbies abertos",
@@ -57,7 +57,7 @@
   "searchSessions": "Buscar um lobby, um PIN, um anfitrião",
   "filterState": "Estado",
   "stateLobby": "Lobby",
-  "statePlaying": "Em andamento",
+  "statePlaying": "Em jogo",
   "sortPlayers": "Mais participantes",
   "sortPin": "PIN",
   "sessionCount_one": "{{count}} lobby",
@@ -95,15 +95,15 @@
       "orphans_one": "{{count}} mídia não usada por nada ({{size}})",
       "orphans_many": "{{count}} mídias não usadas por nada ({{size}})",
       "orphans_other": "{{count}} mídias não usadas por nada ({{size}})",
-      "waiting_one": "— {{count}} ainda dentro do seu dia de tolerância.",
+      "waiting_one": "— {{count}} ainda dentro do dia de carência.",
       "waiting_many": "— {{count}} ainda dentro do seu dia de tolerância.",
-      "waiting_other": "— {{count}} ainda dentro dos seus dias de tolerância.",
+      "waiting_other": "— {{count}} ainda dentro do dia de carência.",
       "stray_one": "{{count}} arquivo no disco sem mídia ({{size}})",
       "stray_many": "{{count}} arquivos no disco sem mídia ({{size}})",
       "stray_other": "{{count}} arquivos no disco sem mídia ({{size}})",
       "guard": {
         "empty_database": "O banco de dados não contém mídias, mas o volume contém arquivos: nada é excluído. Verifique se o banco de dados e o volume de mídias pertencem um ao outro.",
-        "database_older": "Algumas mídias perderam seu arquivo: o banco de dados parece mais antigo que o volume de mídias (restaurado sozinho?). Os arquivos guardados são mantidos até coincidirem."
+        "database_older": "Algumas mídias perderam seu arquivo: o banco de dados parece mais antigo que o volume de mídias (restaurado sozinho?). Os arquivos armazenados são mantidos até coincidirem."
       },
       "lastRun": {
         "auto": "Última limpeza {{ago}}, automática",
@@ -114,8 +114,8 @@
       "review": "Revisar e limpar…",
       "auto": {
         "label": "Limpeza automática",
-        "on": "Ligada: a cada hora, o que nada usa é excluído sem perguntar.",
-        "off": "Desligada: nada é excluído até você revisar a lista.",
+        "on": "Ativada: a cada hora, o que nada usa é excluído sem perguntar.",
+        "off": "Desativada: nada é excluído até você revisar a lista.",
         "confirmTitle": "Limpar sem perguntar?",
         "risk": "A cada hora, as mídias que nada usou por um dia são excluídas sem serem mostradas a você antes.",
         "forGood": "Excluídas para sempre: nenhuma cópia é mantida, nada as traz de volta.",
@@ -125,13 +125,13 @@
       },
       "list": {
         "title": "Mídias que nada usa",
-        "hint": "Desmarque o que manter. Uma mídia usada novamente desde que esta lista foi aberta é mantida de qualquer jeito.",
+        "hint": "Desmarque o que manter. Uma mídia usada novamente desde que esta lista foi aberta é mantida de qualquer forma.",
         "summary": "{{picked}} de {{count}} · {{size}}",
         "files": "Arquivos no disco sem mídia",
         "filesSummary_one": "{{count}} arquivo · {{size}}",
         "filesSummary_many": "{{count}} arquivos · {{size}}",
         "filesSummary_other": "{{count}} arquivos · {{size}}",
-        "empty": "Nada a limpar: toda mídia está em uso, ou ainda dentro do seu dia de tolerância.",
+        "empty": "Nada a limpar: toda mídia está em uso, ou ainda dentro do seu dia de carência.",
         "delete_one": "Excluir {{count}} item · libera {{size}}",
         "delete_many": "Excluir {{count}} itens · libera {{size}}",
         "delete_other": "Excluir {{count}} itens · libera {{size}}",
@@ -141,8 +141,8 @@
         "play": "Reproduzir {{name}}",
         "pause": "Pausar {{name}}"
       },
-      "cleaned": "Excluído: {{media}} mídias, {{files}} arquivos no disco.",
-      "busy": "Uma passada já está em execução: tente novamente em um instante.",
+      "cleaned": "Excluídos: {{media}} mídias, {{files}} arquivos no disco.",
+      "busy": "Uma limpeza já está em execução: tente novamente em instantes.",
       "failed": "Não foi possível executar a limpeza."
     },
     "files": {
@@ -170,7 +170,7 @@
       "addToCatalogNamed": "Adicionar {{name}} às mídias globais",
       "scope": "Quais arquivos",
       "scopeAll": "Todos",
-      "view": "Exibição",
+      "view": "Exibir",
       "viewList": "Lista",
       "viewGrid": "Grade",
       "perPage": "Por página",
@@ -241,10 +241,10 @@
       "withdrawTitle_one": "Retirar {{count}} mídia global?",
       "withdrawTitle_many": "Retirar {{count}} mídias globais?",
       "withdrawTitle_other": "Retirar {{count}} mídias globais?",
-      "playing_one": "Deixado de fora, um lobby está reproduzindo: {{names}}.",
+      "playing_one": "Deixado de fora, um lobby está reproduzindo-o: {{names}}.",
       "playing_many": "Deixadas de fora, mídias que lobbies estão reproduzindo: {{names}}.",
-      "playing_other": "Deixadas de fora, mídias que lobbies estão reproduzindo: {{names}}.",
-      "unused": "Nenhum deles está em uso: nada quebra.",
+      "playing_other": "Deixadas de fora, há lobbies reproduzindo-as: {{names}}.",
+      "unused": "Nenhuma delas está em uso: nada quebra.",
       "progress": "{{done}} de {{total}}…"
     }
   },

@@ -490,7 +490,7 @@
     },
     "public": {
       "address": "Esta instância é acedida a partir da internet, em {{origin}}: não há rede local a definir. Testa este endereço a partir de um telemóvel com dados móveis e depois torna-o o endereço do convite.",
-      "access": "Acedida a partir da internet em modo local: quem tiver o seu endereço pode tomar o lugar de anfitrião e apresentar quizzes. Bloqueia-a com uma palavra-passe quando tomares o lugar. Não guardes nada privado nela; as contas precisam de um fornecedor de identidade (AUTH_MODE=oidc).",
+      "access": "Acedida a partir da internet em modo local: quem tiver o seu endereço pode tomar o lugar de anfitrião e apresentar quizzes. Bloqueia-a com uma frase-passe quando tomares o lugar. Não guardes nada privado nela; as contas precisam de um fornecedor de identidade (AUTH_MODE=oidc).",
       "tokenSet": "ADMIN_TOKEN está definido: a administração web mantém-se fechada a quem não o tiver.",
       "tokenUnset": "Sem ADMIN_TOKEN, a administração web não altera nada depois de a configuração estar concluída."
     },

@@ -37,7 +37,7 @@
   "newName": "Meu {{parent}}",
   "name": "Nome",
   "startsFrom": "Começa de",
-  "startsFromHint": "Um tema guarda apenas o que muda; o resto segue o tema incluído do qual ele parte, e há um retorno a ele onde não pode ser usado.",
+  "startsFromHint": "Um tema mantém apenas o que muda; o resto segue o tema incluído do qual ele parte, e há um retorno a ele onde não pode ser usado.",
   "cancel": "Cancelar",
   "create": "Criar",
   "close": "Fechar",
