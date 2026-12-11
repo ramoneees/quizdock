@@ -72,10 +72,10 @@
       "defaultName": "Лобі {{host}}"
     },
     "notPlayed": "Не проведено",
-    "statQuestionsPlayed_one": "Показано {{count}} запитання з {{total}}",
+    "statQuestionsPlayed_one": "Пройдено запитань: {{count}} з {{total}}",
     "statQuestionsPlayed_few": "Показано {{count}} запитання з {{total}}",
     "statQuestionsPlayed_many": "Показано {{count}} запитань з {{total}}",
-    "statQuestionsPlayed_other": "Показано {{count}} запитання з {{total}}",
+    "statQuestionsPlayed_other": "Пройдено запитань: {{count}} з {{total}}",
     "statSuccessOf_one": "{{count}} правильна відповідь з {{total}}",
     "statSuccessOf_few": "{{count}} правильні відповіді з {{total}}",
     "statSuccessOf_many": "{{count}} правильних відповідей з {{total}}",
