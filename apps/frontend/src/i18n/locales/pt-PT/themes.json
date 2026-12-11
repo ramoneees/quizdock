@@ -1,12 +1,12 @@
 {
   "title": "Temas",
-  "intro": "O aspeto de um quiz na projeção e nos telemóveis dos jogadores, do lobby ao pódio. Qualquer anfitrião pode usar qualquer tema; o seu proprietário e os administradores alteram-no.",
+  "intro": "O aspeto de um quiz na projeção e nos telemóveis dos participantes, do lobby ao pódio. Qualquer anfitrião pode usar qualquer tema; o seu proprietário e os administradores alteram-no.",
   "import": "Importar",
   "new": "Novo tema",
   "search": "Procurar por nome",
   "accessibleOnly": "Só acessíveis",
   "accessible": "Acessível",
-  "accessibleHint": "Contrastes e marcas verificados para todos os jogadores",
+  "accessibleHint": "Contrastes e marcas verificados para todos os participantes",
   "shipped": "Incluído no QuizDock · {{n}}",
   "library": "Criado pelos anfitriões · {{n}}",
   "shippedMeta": "Incluído no QuizDock · apenas leitura",
@@ -15,7 +15,7 @@
   "usedIn_one": "Usado em {{count}} quiz",
   "usedIn_many": "Usado em {{count}} quizzes",
   "usedIn_other": "Usado em {{count}} quizzes",
-  "unused": "Não utilizados",
+  "unused": "Não utilizado",
   "newFrom": "Novo tema a partir dele",
   "edit": "Editar",
   "duplicate": "Duplicar",
@@ -83,7 +83,7 @@
     "slot_background_contrast": "As respostas destacam-se do fundo (3:1)",
     "accent_background_contrast": "O acento destaca-se do fundo (3:1)",
     "slots_distinct": "As oito cores das respostas parecem diferentes",
-    "slots_distinct_color_vision": "As primeiras quatro distinguem-se para jogadores daltónicos",
+    "slots_distinct_color_vision": "As primeiras quatro distinguem-se para participantes daltónicos",
     "icons_distinct": "Os oito ícones são diferentes"
   },
   "preview": {
@@ -117,7 +117,7 @@
     "size": "Tamanho",
     "tileSize": "Tamanho do mosaico",
     "blur": "Desfocagem",
-    "grayscale": "Tons de cinza"
+    "grayscale": "Tons de cinzento"
   },
   "icons": {
     "button": "Ícone…",
@@ -177,7 +177,7 @@
     "shippedPicture": {
       "halloween": "Noite de Halloween",
       "christmas": "Noite de Natal",
-      "new-year": "Fogos de artificio do ano novo",
+      "new-year": "Fogos de artifício do ano novo",
       "easter": "Prado de Páscoa",
       "summer": "Praia de verão"
     },
@@ -221,11 +221,11 @@
       "festive": "Festivo"
     },
     "confetti": "confetes",
-    "confettiLabel": "Confetes para os jogadores que acertaram na resposta",
+    "confettiLabel": "Confetes para os participantes que acertaram na resposta",
     "motionHint": "A opção Animações do lobby e o movimento reduzido de cada dispositivo prevalecem sempre.",
     "accessibility": "Acessibilidade",
     "checksMet": "{{met}} de {{total}} verificações cumpridas",
-    "accessibilityHint": "Medido nas cores do tema, nunca declarado. Um tema acessível traz o selo na biblioteca e nas definições do quiz; os outros não trazem nada. Um projetor mostra as cores à sua maneira: isto são guias, nada fica bloqueado.",
+    "accessibilityHint": "Medido nas cores do tema, nunca declarado. Um tema acessível traz o selo na biblioteca e nas definições do quiz; os outros não trazem nada. Um projetor mostra as cores à sua maneira: são guias, nada fica bloqueado.",
     "license": "Licença",
     "noLicense": "Sem licença",
     "licenseHelp": "Os termos segundo os quais outros podem reutilizar o tema; uma loja da comunidade precisa de um. Tens de ter os direitos sobre as imagens, ícones, efeitos e o tipo de letra."

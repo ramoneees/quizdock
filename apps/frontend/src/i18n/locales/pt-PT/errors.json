@@ -1,7 +1,7 @@
 {
   "auth": {
     "required": "Autenticação necessária.",
-    "login_failed": "Não foi possível concluir a sessão. Tenta novamente.",
+    "login_failed": "Não foi possível iniciar sessão. Tenta novamente.",
     "cross_origin": "Este pedido não veio da própria página da aplicação.",
     "host_required": "Papel de anfitrião necessário.",
     "host_only": "Esta é uma ação do anfitrião; um administrador gere a instância, não apresenta.",
@@ -39,7 +39,7 @@
     "capture_locked": "O registo integral só pode ser alterado antes de o quiz começar.",
     "options_locked": "Estas opções só podem ser alteradas antes de o quiz começar.",
     "join_url_invalid": "Endereço de convite inválido (esperava-se http(s)://host[:port]).",
-    "archive_quiz_gone": "O quiz foi eliminado enquanto era jogado: terminou sem ficheiro.",
+    "archive_quiz_gone": "O quiz foi eliminado enquanto era jogado: terminou sem arquivo.",
     "locked": "Este lobby já não aceita novos participantes.",
     "open_access_forbidden": "O acesso aberto não é permitido neste servidor.",
     "open_access_guests_only": "No acesso aberto os participantes não têm conta: sem registo pessoal, sem nome retirado de uma conta.",
@@ -49,7 +49,7 @@
     "step_not_played": "Este passo ainda não foi jogado."
   },
   "participant": {
-    "not_found": "Jogador não encontrado."
+    "not_found": "Participante não encontrado."
   },
   "nickname": {
     "taken": "Este nome de utilizador já está ocupado neste lobby.",

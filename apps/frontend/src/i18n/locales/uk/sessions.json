@@ -31,7 +31,7 @@
     "fallbackTitle": "Сесія",
     "exportCsv": "Експорт (CSV)",
     "history": "Історія",
-    "statParticipants": "Гравці",
+    "statParticipants": "Учасники",
     "statSuccessRate": "Загальна успішність",
     "statQuestions": "Запитання",
     "questionResultsTitle": "Результати за запитаннями",
@@ -40,7 +40,7 @@
     "thAnswers": "Відповіді",
     "thSuccessRate": "Успішність",
     "thAvgTime": "Сер. час",
-    "participantsTitle": "Гравці",
+    "participantsTitle": "Учасники",
     "noPersonalTracking": "Для цієї сесії не записано жодного індивідуального результату: персоналізоване відстеження було вимкнено — збережено лише загальні результати групи.",
     "thRank": "Місце",
     "thNickname": "Ім'я",
@@ -82,7 +82,7 @@
     "statSuccessOf_other": "{{count}} правильної відповіді з {{total}}"
   },
   "player": {
-    "notFound": "Гравця не знайдено.",
+    "notFound": "Учасника не знайдено.",
     "summary": "№{{rank}} · {{score}} б. · {{correct}}/{{answered}} правильних",
     "exportCsv": "Експортувати (CSV)",
     "session": "Сесія",
@@ -106,7 +106,7 @@
       "time": "Час (с)",
       "yes": "так",
       "no": "ні",
-      "filenameLabel": "гравець"
+      "filenameLabel": "учасник"
     }
   },
   "gatherings": {

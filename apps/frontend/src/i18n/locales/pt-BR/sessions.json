@@ -2,7 +2,7 @@
   "status": {
     "ended": "Encerrada",
     "interrupted": "Interrompida",
-    "archived": "Arquivado",
+    "archived": "Arquivada",
     "lobby": "Lobby",
     "in_progress": "Em andamento"
   },
@@ -30,7 +30,7 @@
     "fallbackTitle": "Sessão",
     "exportCsv": "Exportar (CSV)",
     "history": "Histórico",
-    "statParticipants": "Jogadores",
+    "statParticipants": "Participantes",
     "statSuccessRate": "Acerto geral",
     "statQuestions": "Perguntas",
     "questionResultsTitle": "Resultados por pergunta",
@@ -39,7 +39,7 @@
     "thAnswers": "Respostas",
     "thSuccessRate": "Acertos",
     "thAvgTime": "Tempo méd.",
-    "participantsTitle": "Jogadores",
+    "participantsTitle": "Participantes",
     "noPersonalTracking": "Nenhum resultado individual foi registrado nesta sessão: o rastreamento personalizado estava desativado — apenas os resultados gerais do grupo são mantidos.",
     "thRank": "Posição",
     "thNickname": "Apelido",
@@ -78,7 +78,7 @@
     "statSuccessOf_other": "{{count}} respostas certas de {{total}}"
   },
   "player": {
-    "notFound": "Jogador não encontrado.",
+    "notFound": "Participante não encontrado.",
     "summary": "#{{rank}}.º · {{score}} pts · {{correct}}/{{answered}} corretas",
     "exportCsv": "Exportar (CSV)",
     "session": "Sessão",
@@ -102,7 +102,7 @@
       "time": "Tempo (s)",
       "yes": "sim",
       "no": "não",
-      "filenameLabel": "jogador"
+      "filenameLabel": "participante"
     }
   },
   "gatherings": {

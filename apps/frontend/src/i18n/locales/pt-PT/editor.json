@@ -32,8 +32,8 @@
     "mediaTailHelp": "Quando o áudio ou o vídeo de uma pergunta dura mais do que o seu cronómetro, a pergunta é prolongada até ao fim da multimédia mais esta pausa: nada é cortado a meio da reprodução.",
     "seconds": "s",
     "sharingLegend": "Idioma e partilha",
-    "feedbackDescription": "O que os jogadores acham do quiz: no fim de um jogo, podem avaliá-lo de 0 a 5 e deixar um comentário.",
-    "themeDescription": "O aspeto do quiz na projeção e nos telemóveis dos jogadores, do lobby ao pódio.",
+    "feedbackDescription": "O que os participantes acham do quiz: no fim de um jogo, podem avaliá-lo de 0 a 5 e deixar um comentário.",
+    "themeDescription": "O aspeto do quiz na projeção e nos telemóveis dos participantes, do lobby ao pódio.",
     "soundTailDescription": "A pausa mantida após o áudio ou o vídeo de uma pergunta antes de avançar. O nível de som e quem ouve o áudio definem-se no lobby.",
     "sharingDescription": "A língua em que o quiz está escrito e quem o pode ver. Uma licença e etiquetas permitem-te oferecê-lo como modelo.",
     "sharingSummary_one": "{{license}} · {{count}} etiqueta",
@@ -41,7 +41,7 @@
     "sharingSummary_other": "{{license}} · {{count}} etiquetas",
     "noLicense": "Sem licença",
     "languageLabel": "Idioma",
-    "languageHelp": "O idioma em que o quiz está escrito. Os jogadores veem-no nos modelos e uma loja filtra por ele.",
+    "languageHelp": "O idioma em que o quiz está escrito. Os participantes veem-no nos modelos e uma loja filtra por ele.",
     "licenseLabel": "Licença",
     "licenseHelp": "Os termos segundo os quais outros podem reutilizar o quiz. Obrigatória para o oferecer como modelo. Tens de ser titular dos direitos sobre o respetivo conteúdo e multimédia.",
     "license": {
@@ -62,7 +62,7 @@
     "saved": "Guardado"
   },
   "broadcast": {
-    "fullCaptureHelp": "Guarda os detalhes das respostas de cada jogador (registo individual). Ativa antes de apresentar.",
+    "fullCaptureHelp": "Guarda os detalhes das respostas de cada participante (registo individual). Ativa antes de apresentar.",
     "publish": "Publicar (pronto)",
     "presenting": "A iniciar…",
     "present": "Apresentar",
@@ -72,9 +72,9 @@
     "fullCaptureNext": "Registo integral das respostas na próxima vez que for jogado"
   },
   "feedback": {
-    "enableLabel": "Permitir comentários dos jogadores",
+    "enableLabel": "Permitir comentários dos participantes",
     "enableHelp": "É oferecido um painel de avaliação no fim do quiz, todas as vezes que for jogado.",
-    "title": "Comentários dos jogadores",
+    "title": "Comentários dos participantes",
     "off": "Desligado",
     "empty": "Ainda sem comentários.",
     "anonymous": "Anónimo",
@@ -472,7 +472,7 @@
       "oneSlideVisual": "Um slide mostra uma imagem ou um vídeo, não ambos."
     },
     "clearConfirm": {
-      "title": "Remover todas as multimédias?",
+      "title": "Remover todos os multimédia?",
       "description": "A cronologia fica vazia: as suas imagens, vídeos e áudios são retirados deste passo. Nada se perde até guardares.",
       "confirm": "Remover"
     },
@@ -489,7 +489,7 @@
     },
     "picture": {
       "behindNote": "Atrás do texto, a multimédia preenche a área: só o ponto de recorte se aplica.",
-      "fit": "Ajuste",
+      "fit": "Preencher",
       "fitValue": {
         "contain": "Inteira",
         "cover": "Preencher a moldura"
@@ -498,7 +498,7 @@
       "focusValue": {
         "center": "Centro",
         "top": "Topo",
-        "bottom": "Fundo",
+        "bottom": "Base",
         "left": "Esquerda",
         "right": "Direita"
       },
@@ -520,7 +520,7 @@
       "caption": "Elementos: {{n}} · total {{total}} s",
       "element": "Elemento",
       "channels": "Canais",
-      "start": "Iniciar",
+      "start": "Início",
       "length": "Duração",
       "note": "O que faz",
       "open": "Abrir",
@@ -554,7 +554,7 @@
       "rule": "As respostas dadas depois da dica perdem {{penalty}} % dos pontos da pergunta; a sequência fica intacta. O anfitrião pode desativar as dicas.",
       "image": "Imagem (facultativa se houver texto)",
       "video": "Vídeo",
-      "audio": "Som",
+      "audio": "Áudio",
       "videoExcludesImage": "Um vídeo ocupa o lugar da imagem.",
       "videoExcluded": "Já há uma imagem ou um som: um vídeo traz ambos.",
       "videoHasSound": "O vídeo traz o próprio som.",
@@ -574,7 +574,7 @@
     "conflictTip": "O som da dica sobrepõe-se ao da pergunta: durante o jogo, o da dica toma o controlo."
   },
   "preview": {
-    "view": "Pré-visualização (vista do jogador)",
+    "view": "Pré-visualização (vista do participante)",
     "exitFullscreen": "Sair do ecrã inteiro",
     "fullscreen": "Ecrã inteiro",
     "noQuestions": "Este quiz ainda não tem perguntas.",
@@ -621,7 +621,7 @@
     "convertingPercent": "A converter… {{percent}} %",
     "cancelConversion": "Cancelar",
     "notice": {
-      "gifFirstFrame": "GIF animado: só a primeira imagem é mantida."
+      "gifFirstFrame": "GIF animado: só o primeiro fotograma é mantido."
     },
     "library": {
       "close": "Fechar",
@@ -706,9 +706,9 @@
     "running_one": "{{count}} lobby está a jogá-lo",
     "running_many": "{{count}} lobbies estão a jogá-lo",
     "running_other": "{{count}} lobbies estão a jogá-lo",
-    "players_one": "{{count}} jogador",
-    "players_many": "{{count}} jogadores",
-    "players_other": "{{count}} jogadores",
+    "players_one": "{{count}} participante",
+    "players_many": "{{count}} participantes",
+    "players_other": "{{count}} participantes",
     "liveEditsHint": "As edições de aspeto e apresentação (fundos, contraste, explicações, slides) chegam aos lobbies que o estão a jogar no passo seguinte; perguntas e respostas mantêm-se como foram lançadas."
   },
   "publication": {
@@ -730,12 +730,12 @@
       "uncredited_one": "{{count}} multimédia sem crédito",
       "uncredited_many": "{{count}} multimédia sem crédito",
       "uncredited_other": "{{count}} multimédia sem crédito",
-      "credited": "Todas as multimédias têm crédito"
+      "credited": "Todos os multimédia têm crédito"
     },
     "fix": {
       "ready": "Primeiro, marca o quiz como pronto (Publicar).",
       "settings": "Define-o nas definições do quiz, em Partilha.",
-      "size": "Torna mais leves ou remove as multimédias mais pesadas:",
+      "size": "Torna mais leves ou remove os multimédia mais pesados:",
       "credit": "És responsável pelos direitos de todas as imagens, áudios e vídeos que publicas. Indica o crédito na tua biblioteca de multimédia (autor, licença, fonte)."
     },
     "kind": {
@@ -833,7 +833,7 @@
       "mediaLeft": "Multimédia à esquerda",
       "mediaRight": "Multimédia à direita",
       "mediaBehind": "Multimédia ao fundo",
-      "mediaOnly": "Multimédia sozinho"
+      "mediaOnly": "Apenas multimédia"
     },
     "description": {
       "title": "Um título, centrado.",

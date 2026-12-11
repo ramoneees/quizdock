@@ -180,7 +180,7 @@
     "APP_PUBLIC_URL": "Endereço público",
     "HOST_LAN_IPS": "Endereços da rede local",
     "QUIZ_STORE_URL": "Catálogos da comunidade",
-    "QUIZ_STORE_HOSTS": "Hosts permitidos para downloads",
+    "QUIZ_STORE_HOSTS": "Servidores autorizados para downloads",
     "UPDATE_CHECK": "Verificar novas versões",
     "DATABASE_URL": "Banco de dados",
     "REDIS_URL": "Redis",
@@ -244,7 +244,7 @@
       "search": "Pesquisar os quizzes"
     },
     "sessions": {
-      "purge": "Limpar sessões antigas"
+      "purge": "Purgar sessões antigas"
     },
     "settings": {
       "list": "Configurações",
@@ -408,7 +408,7 @@
     },
     "transfer": {
       "title": "Transferir “{{title}}”",
-      "help": "Para outra conta: a mídia usada apenas por este quiz e o histórico dele a acompanham; {{owner}} mantém o restante.",
+      "help": "Para outra conta: a mídia usada apenas por este quiz e o histórico dele o acompanham; {{owner}} mantém o restante.",
       "search": "Nome, assunto ou e-mail"
     },
     "actionsFor": "Ações de {{title}}"
@@ -465,8 +465,8 @@
     "count_many": "{{count}} configurações alteradas aqui.",
     "count_other": "{{count}} configurações alteradas aqui.",
     "export": "Exportar como .env",
-    "exportHelp": "Para fixá-las em um .env (e depois retomá-las aqui), ou para movê-las para outra instância:",
-    "resetAll": "Retomar tudo"
+    "exportHelp": "Para fixá-las em um .env (e depois revertê-las aqui), ou para movê-las para outra instância:",
+    "resetAll": "Reverter tudo"
   },
   "setup": {
     "title": "Configurando esta instância",
@@ -533,10 +533,10 @@
       "help": "O servidor não consegue saber se um celular o alcança: só um celular pode. Escaneie com um celular o código de um endereço — no Wi-Fi dos convidados ou em dados móveis, como um participante estaria. Um endereço testado é oferecido primeiro.",
       "start": "Testar este endereço",
       "again": "Testar de novo",
-      "scan": "Escaneie com um celular: a página avisa a este que a conexão funcionou.",
+      "scan": "Escaneie com um celular: a página avisa a esse celular que a conexão funcionou.",
       "reached": "Alcançado de um celular ({{agent}}).",
       "why": {
-        "title": "Não alcançou? As causas habituais",
+        "title": "Não funcionou? As causas habituais",
         "network": "Não é a mesma rede: um endereço local (192.168…, 10…) só responde a celulares dessa rede — o Wi-Fi dos convidados costuma ser outro; em dados móveis nunca responde.",
         "isolation": "Convidados isolados: muitas redes Wi-Fi de convidados ou públicas impedem que os dispositivos se enxerguem. Use o endereço público, ou uma rede sem isso.",
         "firewall": "Um firewall: a máquina pode recusar conexões de entrada na porta do aplicativo.",
@@ -559,7 +559,7 @@
       "samples": "Uma conta (seu assunto — local:<name> no modo local — ou seu e-mail): os quizzes de exemplo vão para o banco dela."
     },
     "summary": {
-      "set": "Definido além dos padrões",
+      "set": "Definido de forma diferente do padrão",
       "env": "O que foi definido aqui, como um trecho de .env — para fixar lá:"
     },
     "blocked": "Um problema bloqueante acima: corrija-o (no .env, depois reinicie), verifique de novo, e o assistente continua."
@@ -627,7 +627,7 @@
       "updated": "Atualizado às {{time}}",
       "stale": "Não foi possível ler novamente — números de {{ago}}",
       "games": "Jogos em andamento",
-      "players": "Jogadores conectados",
+      "players": "Participantes conectados",
       "none": "Nenhum jogo está sendo jogado agora.",
       "lobby_one": "{{count}} no lobby",
       "lobby_many": "{{count}} no lobby",
@@ -640,7 +640,7 @@
       "quiz": "Quiz",
       "host": "Anfitrião",
       "progress": "Onde está",
-      "players": "Jogadores",
+      "players": "Participantes",
       "since": "Aberto",
       "month": "Mês"
     },
@@ -677,9 +677,9 @@
       "title": "Nos últimos 12 meses",
       "none": "Nenhum jogo foi jogado nos últimos 12 meses.",
       "games": "Jogos",
-      "players": "Jogadores",
+      "players": "Participantes",
       "success": "Taxa de acerto",
-      "withAccount": "Jogadores com conta",
+      "withAccount": "Participantes com conta",
       "accounts_one": "{{count}} com conta",
       "accounts_many": "{{count}} com conta",
       "accounts_other": "{{count}} com conta",
@@ -695,7 +695,7 @@
     }
   },
   "accounts": {
-    "search": "Procurar uma conta (nome, assunto, e-mail)",
+    "search": "Procurar uma conta (nome, identificador, e-mail)",
     "role": "Papel",
     "anyRole": "Qualquer papel",
     "roles": {
@@ -712,7 +712,7 @@
       "roles": "Papéis",
       "quizzes": "Quizzes",
       "games": "Jogos apresentados",
-      "created": "Criado",
+      "created": "Criada",
       "actions": "Ações"
     },
     "grantedHere": "Concedida pela administração",
@@ -753,7 +753,7 @@
       "failed_one": "{{count}} falhou",
       "failed_many": "{{count}} falharam",
       "failed_other": "{{count}} falharam",
-      "list": "Migrations aplicadas, mais recentes primeiro"
+      "list": "Migrações aplicadas, mais recentes primeiro"
     },
     "version": {
       "title": "Versão",
@@ -788,15 +788,15 @@
     "unset": "{{key}} não está definida.",
     "postgres_ok": "PostgreSQL acessível",
     "postgres_superuser": "O QuizDock se conecta como superusuário do PostgreSQL. No servidor, ./quizdock db:roles cria uma função própria para ele, com um backup feito antes.",
-    "migrations_applied_one": "{{count}} migration aplicada",
+    "migrations_applied_one": "{{count}} migração aplicada",
     "migrations_applied_many": "{{count}} migrations aplicadas",
     "migrations_applied_other": "{{count}} migrations aplicadas",
-    "migrations_pending_one": "{{count}} migration pendente: execute a etapa de migrate.",
+    "migrations_pending_one": "{{count}} migração pendente: execute a etapa de migração.",
     "migrations_pending_many": "{{count}} migrations pendentes: execute a etapa de migrate.",
-    "migrations_pending_other": "{{count}} migrations pendentes: execute a etapa de migrate.",
-    "migrations_failed_one": "{{count}} migration falhou: consulte prisma migrate resolve.",
+    "migrations_pending_other": "{{count}} migrações pendentes: execute a etapa de migração.",
+    "migrations_failed_one": "{{count}} migração falhou: consulte prisma migrate resolve.",
     "migrations_failed_many": "{{count}} migrations falharam: consulte prisma migrate resolve.",
-    "migrations_failed_other": "{{count}} migrations falharam: consulte prisma migrate resolve.",
+    "migrations_failed_other": "{{count}} migrações falharam: consulte prisma migrate resolve.",
     "postgres_failed": "PostgreSQL inacessível: {{error}}",
     "redis_ok": "Redis acessível",
     "redis_failed": "Redis inacessível: {{error}}",

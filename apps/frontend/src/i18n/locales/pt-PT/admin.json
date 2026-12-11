@@ -180,7 +180,7 @@
     "APP_PUBLIC_URL": "Endereço público",
     "HOST_LAN_IPS": "Endereços de rede local",
     "QUIZ_STORE_URL": "Catálogos comunitários",
-    "QUIZ_STORE_HOSTS": "Anfitriões permitidos para transferências",
+    "QUIZ_STORE_HOSTS": "Servidores autorizados para transferências",
     "UPDATE_CHECK": "Verificar novas versões",
     "DATABASE_URL": "Base de dados",
     "REDIS_URL": "Redis",
@@ -240,11 +240,11 @@
       "archive": "Arquivar um quiz",
       "restore": "Restaurar um quiz arquivado",
       "delete": "Eliminar um quiz",
-      "orphans": "Quizzes inacessíveis a todos",
+      "orphans": "Quizzes a que ninguém consegue aceder",
       "search": "Procurar os quizzes"
     },
     "sessions": {
-      "purge": "Depurar sessões antigas"
+      "purge": "Purgar sessões antigas"
     },
     "settings": {
       "list": "Definições",
@@ -408,7 +408,7 @@
     },
     "transfer": {
       "title": "Ceder “{{title}}”",
-      "help": "Para outra conta: a multimédia usada apenas por este quiz e o seu histórico acompanham-no; {{owner}} mantém o resto.",
+      "help": "Para outra conta: os multimédia usados apenas por este quiz e o respetivo histórico acompanham-no; {{owner}} mantém o resto.",
       "search": "Nome, assunto ou e-mail"
     },
     "actionsFor": "Ações para {{title}}"
@@ -465,8 +465,8 @@
     "count_many": "{{count}} definições alteradas aqui.",
     "count_other": "{{count}} definições alteradas aqui.",
     "export": "Exportar como .env",
-    "exportHelp": "Para as fixar no .env (depois as retomar aqui), ou para as mover para outra instância:",
-    "resetAll": "Retomar tudo"
+    "exportHelp": "Para as fixar no .env (e depois as reverter aqui), ou para as mover para outra instância:",
+    "resetAll": "Reverter tudo"
   },
   "setup": {
     "title": "A configurar esta instância",
@@ -533,10 +533,10 @@
       "help": "O servidor não consegue saber se um telemóvel o alcança: só um telemóvel o consegue. Lê o código de um endereço com um telemóvel — no Wi-Fi dos convidados ou em dados móveis, como um participante estaria. Um endereço testado é oferecido primeiro.",
       "start": "Testar este endereço",
       "again": "Testar de novo",
-      "scan": "Lê com um telemóvel: a página diz-lhe a este que passou.",
+      "scan": "Lê com um telemóvel: a página indica a esse telemóvel que passou.",
       "reached": "Alcançado a partir de um telemóvel ({{agent}}).",
       "why": {
-        "title": "Não alcançou? As causas habituais",
+        "title": "Não funcionou? As causas habituais",
         "network": "Não é a mesma rede: um endereço local (192.168…, 10…) só responde a telemóveis nessa rede — o Wi-Fi dos convidados é muitas vezes outra; em dados móveis nunca responde.",
         "isolation": "Convidados isolados: muitas redes Wi-Fi de convidados ou públicas impedem que os dispositivos se vejam uns aos outros. Usa o endereço público, ou uma rede sem isso.",
         "firewall": "Uma firewall: a máquina pode recusar ligações à entrada na porta da aplicação.",
@@ -559,7 +559,7 @@
       "samples": "Uma conta (o seu assunto — local:<name> em modo local — ou o seu e-mail): os quizzes de amostra vão para o seu banco."
     },
     "summary": {
-      "set": "Definido para além das predefinições",
+      "set": "Definido de forma diferente da predefinição",
       "env": "O que foi definido aqui, como um excerto de .env — para o fixar lá:"
     },
     "blocked": "Um problema bloqueante acima: corrige-o (em .env, depois reinicia), verifica de novo, e o assistente continua."
@@ -627,20 +627,20 @@
       "updated": "Atualizado às {{time}}",
       "stale": "Não foi possível ler novamente — dados de {{ago}}",
       "games": "Jogos em curso",
-      "players": "Jogadores ligados",
+      "players": "Participantes ligados",
       "none": "Nenhum jogo está a ser jogado neste momento.",
       "lobby_one": "{{count}} no lobby",
       "lobby_many": "{{count}} no lobby",
       "lobby_other": "{{count}} no lobby",
       "playing_one": "{{count}} a ser jogado",
-      "playing_many": "{{count}} a ser jogado",
-      "playing_other": "{{count}} a ser jogado"
+      "playing_many": "{{count}} a serem jogados",
+      "playing_other": "{{count}} a serem jogados"
     },
     "columns": {
       "quiz": "Quiz",
       "host": "Anfitrião",
       "progress": "Onde está",
-      "players": "Jogadores",
+      "players": "Participantes",
       "since": "Aberto",
       "month": "Mês"
     },
@@ -677,9 +677,9 @@
       "title": "Nos últimos 12 meses",
       "none": "Nenhum jogo foi jogado nos últimos 12 meses.",
       "games": "Jogos",
-      "players": "Jogadores",
+      "players": "Participantes",
       "success": "Taxa de sucesso",
-      "withAccount": "Jogadores com conta",
+      "withAccount": "Participantes com conta",
       "accounts_one": "{{count}} com conta",
       "accounts_many": "{{count}} com conta",
       "accounts_other": "{{count}} com conta",
@@ -695,7 +695,7 @@
     }
   },
   "accounts": {
-    "search": "Procurar uma conta (nome, assunto, e-mail)",
+    "search": "Procurar uma conta (nome, identificador, e-mail)",
     "role": "Função",
     "anyRole": "Qualquer função",
     "roles": {
@@ -712,7 +712,7 @@
       "roles": "Funções",
       "quizzes": "Quizzes",
       "games": "Jogos apresentados",
-      "created": "Criado",
+      "created": "Criada",
       "actions": "Ações"
     },
     "grantedHere": "Atribuída pela administração",
@@ -872,10 +872,10 @@
     "accessibilityHint": "Medido nas cores, nunca declarado; apenas um aspeto acessível o diz.",
     "checksMet": "{{met}} de {{total}} verificações cumpridas",
     "check": {
-      "button_text_contrast": "O texto branco nos botões principais atinge 4.5:1",
+      "button_text_contrast": "O texto branco nos botões principais atinge 4,5:1",
       "primary_on_light": "A cor principal destaca-se da página (3:1)",
       "primary_on_dark": "A cor principal destaca-se também da página escura (3:1)",
-      "link_on_light": "As ligações no tom de acento leem-se na página (4.5:1)",
+      "link_on_light": "As ligações no tom de acento leem-se na página (4,5:1)",
       "link_on_dark": "As ligações leem-se também na página escura (4.5:1)"
     },
     "preview": {
