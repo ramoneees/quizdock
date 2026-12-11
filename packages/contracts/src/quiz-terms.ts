@@ -58,4 +58,5 @@ export const QUIZ_LANGUAGES = [
   'ar',
   'hi',
   'ru',
+  'uk',
 ] as const;

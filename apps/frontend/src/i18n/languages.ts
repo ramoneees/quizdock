@@ -34,6 +34,7 @@ const RELEASED = [
   'ja',
   'pl',
   'ru',
+  'uk',
 ] as const;
 export type AppLang = (typeof RELEASED)[number];
 

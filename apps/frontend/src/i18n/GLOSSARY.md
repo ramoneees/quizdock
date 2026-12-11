@@ -2,8 +2,8 @@
 
 The vocabulary of QuizDock's interface, in every shipped locale, and the
 choices behind it. The tables below cover the original five locales; the terms
-of the later ones (Turkish, German, Hindi, Italian, Japanese, Polish, Russian)
-are listed after them. It extends the canonical glossary ratified in
+of the later ones (Turkish, German, Hindi, Italian, Japanese, Polish, Russian,
+Ukrainian) are listed after them. It extends the canonical glossary ratified in
 [ADR 0001](../../../../docs/adr/0001-i18n-et-glossaire.md) (quiz / session /
 participant / animateur / PIN) to every term the interface has grown since. Keep it in step with the `locales/*.json` files: when a term
 changes, change it here and everywhere it appears (the parity test only checks
@@ -304,6 +304,41 @@ fractional form (1,5 вопроса). Ordinals are `{{count}}-е`. _Квиз_ is
 loanword (as in fr/es) rather than _викторина_; _медиафайл_ for media, _инстанс_
 for instance; «…» quotes and polite lowercase “вы”. The locale is
 machine-assisted — native review welcome.
+
+### Ukrainian (`uk`)
+
+| Concept                          | Ukrainian                                                     | Usage                                                                                                                           |
+| -------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| quiz                             | квіз                                                          | The authored content, distinct from the lobby and archived session; a loanword, as in fr and es.                               |
+| my quizzes                       | Мої квізи                                                     | The quiz bank.                                                                                                                  |
+| host                             | ведучий                                                       | The person presenting; role _Ведучий квізу_.                                                                                    |
+| host seat                        | місце ведучого                                                | The single-host lock in local mode.                                                                                             |
+| participant                      | учасник                                                       | The person answering, also where en says “player”; _гравець_ is never said of them (_грати_ stays the verb).                    |
+| nickname                         | ім'я                                                          | The name chosen when joining.                                                                                                   |
+| lobby                            | лобі                                                          | The lobby joined with a PIN: several quizzes in a row and the wait between them; one word only.                                 |
+| on site                          | в залі                                                        | A participant physically present; never the lobby’s word.                                                                       |
+| session                          | сесія                                                         | One completed quiz as shown in History.                                                                                         |
+| console                          | консоль                                                       | The host's control screen.                                                                                                      |
+| projection                       | проєкція                                                      | The shared screen seen in the lobby.                                                                                            |
+| reveal                           | показ                                                         | The moment answers are shown.                                                                                                   |
+| leaderboard                      | рейтинг                                                       | Live standings; lobby standings are _рейтинг лобі_.                                                                             |
+| podium                           | подіум                                                        | Final standings.                                                                                                                |
+| reviews                          | відгуки                                                       | Ratings and comments from participants.                                                                                         |
+| history                          | історія                                                       | Archived sessions and results.                                                                                                  |
+| templates                        | шаблони                                                       | Copies offered to the instance's hosts.                                                                                         |
+| selection                        | добірка                                                       | A named list of quizzes launched into a lobby.                                                                                  |
+| question / slide / answer choice | запитання / слайд / варіант відповіді                         | Quiz content; _варіант_ for short.                                                                                              |
+| scoring / partial credit         | нарахування балів / часткові бали                              | How points are awarded.                                                                                                         |
+| closest wins / tolerate typos    | перемагає найближча відповідь / допускати опечатки             | Numeric and text scoring rules.                                                                                                 |
+| looking back / back to live      | огляд / назад до прямого ефіру                                | Showing a played step again; nothing is replayed.                                                                               |
+| leave / stop / close             | вийти / зупинити / закрити                                    | A participant leaves the lobby; the host stops a quiz, closes the lobby.                                                        |
+
+Ukrainian strings address the user with the polite _ви_, written in lower case as in
+every Ukrainian interface, and keep the verb next to its `{{placeholders}}`. The four
+i18next cardinal forms (`_one`, `_few`, `_many`, `_other`) carry the noun (1 учасник,
+2 учасники, 5 учасників, 1,5 учасника); with a quantity in the genitive the verb is
+neuter singular (п'ять учасників приєдналося). Ordinals are written `{{count}}-те`,
+quotes are «…». The locale is machine-assisted — native review welcome.
 
 - **quiz, not questionnaire.** Product name and common usage; "questionnaire"
   reads like a survey. Kept as `quiz` in every locale (it is a loanword in

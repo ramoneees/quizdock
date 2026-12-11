@@ -191,6 +191,7 @@ export const UI_LANGUAGES = [
   'ja',
   'pl',
   'ru',
+  'uk',
 ] as const;
 
 export type MediaLibraryKind = 'image' | 'video' | 'audio';

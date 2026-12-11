@@ -19,6 +19,7 @@ body:
         - 日本語 (ja)
         - Polski (pl)
         - Русский (ru)
+        - Українська (uk)
     validations:
       required: true
   - type: textarea
