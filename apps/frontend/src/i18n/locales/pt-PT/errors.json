@@ -66,10 +66,10 @@
     "image_too_large": "Esta imagem é demasiado grande (no máximo {{maxMp}} megapíxeis).",
     "not_found": "Multimédia não encontrada.",
     "demo_disabled": "Os carregamentos de multimédia estão desativados na instância de demonstração.",
-    "video_with_audio": "Um vídeo já transporta o seu próprio áudio: remove a faixa de áudio ou o vídeo.",
+    "video_with_audio": "Um vídeo já traz o seu próprio áudio: remove a faixa de áudio ou o vídeo.",
     "wrong_kind": "Esta multimédia não é do tipo que este espaço aceita.",
     "embeds_disabled": "Os vídeos do YouTube e do Vimeo estão desativados nesta instância.",
-    "invalid": "A multimédia da pergunta não é válida.",
+    "invalid": "O multimédia da pergunta não é válido.",
     "quicktime": "Os ficheiros QuickTime (.mov) não são aceites. Exporta o vídeo como MP4 (H.264), por exemplo com o HandBrake (handbrake.fr).",
     "unsupported_video_codec": "Codificador de vídeo não suportado ({{codec}}). Só o H.264 reproduz em todo o lado. Um vídeo gravado num iPhone costuma ser HEVC: converte-o para MP4 H.264, por exemplo com o HandBrake (handbrake.fr), ou define a câmara para “Most Compatible”.",
     "unsupported_audio_codec": "O áudio deste vídeo ({{codec}}) não é AAC. Exporta-o novamente como MP4 H.264 + AAC, por exemplo com o HandBrake (handbrake.fr).",
@@ -89,8 +89,8 @@
   "import": {
     "file_missing": "Ficheiro em falta (campo “file”).",
     "invalid_bundle": "Não é um pacote QuizDock (quiz.json + media/, em zip).",
-    "bundle_too_large": "Este pacote é demasiado grande depois de desempacotado, ou contém demasiados ficheiros.",
-    "media_missing": "A multimédia “{{path}}” é referenciada mas está em falta no pacote.",
+    "bundle_too_large": "Este pacote é demasiado grande depois de descompactado, ou contém demasiados ficheiros.",
+    "media_missing": "O multimédia “{{path}}” é referenciado mas está em falta no pacote.",
     "media_unsupported": "Multimédia não suportada “{{path}}” (png, jpg, gif, webp, avif, mp3, ogg, wav, m4a).",
     "invalid_item": "O item {{item}} do pacote é inválido ({{field}}).",
     "kahoot_template": "Usa o modelo original de folha de cálculo do Kahoot (.xlsx), com uma só folha.",
@@ -135,7 +135,7 @@
       "no_correct": "Um inquérito não tem resposta certa."
     },
     "prompt": {
-      "required": "Escreve a pergunta ou adiciona uma imagem ou um áudio que a faça."
+      "required": "Escreve a pergunta ou adiciona uma imagem ou um áudio que a formule."
     },
     "scoring": {
       "not_available": "Esta pontuação não se aplica a este tipo de pergunta."
@@ -145,7 +145,7 @@
     },
     "hint_empty": "Uma dica precisa de um texto ou de uma imagem.",
     "hint_two_visuals": "Uma dica mostra uma imagem ou um vídeo, não ambos.",
-    "hint_two_sounds": "O vídeo de uma dica traz o próprio som: sem outro som com ele."
+    "hint_two_sounds": "O vídeo de uma dica traz o próprio som: não lhe acrescentes outro."
   },
   "validation": "Alguns campos são inválidos.",
   "internal": "Erro interno.",
@@ -230,7 +230,7 @@
     "not_owner": "Apenas o respetivo proprietário ou um administrador pode alterar este tema.",
     "in_use": "Este tema ainda é utilizado por quizzes ({{count}}): atribui-lhes primeiro outro tema.",
     "is_default": "Este é o tema predefinido da instância: escolhe primeiro outra predefinição.",
-    "invalid_media": "Um ficheiro deste tema está em falta ou não é do tipo que o seu lugar requer.",
+    "invalid_media": "Um ficheiro deste tema está em falta ou não é do tipo exigido pelo seu lugar.",
     "ref_one_of": "Escolhe um tema fornecido com a aplicação ou um tema da biblioteca, não ambos.",
     "icon_invalid": "Este ficheiro não é um ícone SVG legível.",
     "icon_not_square": "Um ícone tem de ser quadrado (o viewBox tão largo como alto).",
@@ -245,7 +245,7 @@
   },
   "background": {
     "image_and_gradient": "Um fundo é uma imagem ou um gradiente, não ambos.",
-    "mode_required": "Escolhe como a imagem é disposta."
+    "mode_required": "Escolhe a forma como a imagem é disposta."
   },
   "selection": {
     "not_found": "Seleção não encontrada.",

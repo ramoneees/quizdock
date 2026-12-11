@@ -402,7 +402,7 @@
     "legend": "Linha do tempo",
     "timeRow": "Fluxo: leitura, respostas, extensão",
     "visualRow": "Canal de imagens",
-    "audioRow": "Canal de som",
+    "audioRow": "Canal de áudio",
     "minimum": "Duração mínima de {{seconds}} s",
     "stretched": "Duração mínima de {{minimum}} s, estendida para {{actual}} s pela mídia",
     "total": "Total de {{seconds}} s",
@@ -454,7 +454,7 @@
       "explanation": "Explicação",
       "explanationHint": "Exibida com a resposta certa",
       "hint": "Dica",
-      "hintHint": "Uma pista durante a pergunta, por parte dos pontos"
+      "hintHint": "Uma pista durante a pergunta, em troca de parte dos pontos"
     },
     "refused": {
       "imageChoice": "Uma escolha por imagem não tem imagem nem vídeo próprios.",
@@ -512,7 +512,7 @@
       "ratioInvalid": "Uma proporção se escreve L:A, números inteiros, entre 1:4 e 4:1."
     },
     "view": {
-      "label": "Visualizar",
+      "label": "Exibição",
       "timeline": "Linha do tempo",
       "list": "Lista"
     },
@@ -786,7 +786,7 @@
     "incomplete_other": "{{count}} perguntas para concluir antes de publicar: estão marcadas na lista.",
     "skipped": "Linha {{row}} ignorada: {{reason}}",
     "reasons": {
-      "invalid_time": "um tempo limite fora de {{min}}–{{max}} segundos",
+      "invalid_time": "um limite de tempo fora de {{min}}–{{max}} segundos",
       "formula": "fórmulas não são lidas",
       "invalid_content": "um texto longo demais para o QuizDock"
     }

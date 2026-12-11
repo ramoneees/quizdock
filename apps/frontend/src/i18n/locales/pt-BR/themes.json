@@ -1,6 +1,6 @@
 {
   "title": "Temas",
-  "intro": "A aparência de um quiz na projeção e nos celulares dos participantes, do lobby ao pódio. Todo anfitrião pode usar todo tema; seu proprietário e os administradores o alteram.",
+  "intro": "A aparência de um quiz na projeção e nos celulares dos participantes, do lobby ao pódio. Qualquer anfitrião pode usar qualquer tema; seu proprietário e os administradores o alteram.",
   "import": "Importar",
   "new": "Novo tema",
   "search": "Buscar por nome",
@@ -36,8 +36,8 @@
   "copyName": "{{name}} (cópia)",
   "newName": "Meu {{parent}}",
   "name": "Nome",
-  "startsFrom": "Começa de",
-  "startsFromHint": "Um tema mantém apenas o que muda; o resto segue o tema incluído do qual ele parte, e há um retorno a ele onde não pode ser usado.",
+  "startsFrom": "Parte de",
+  "startsFromHint": "Um tema mantém apenas o que muda; o resto segue o tema incluído do qual ele parte, e recorre a ele onde não pode ser usado.",
   "cancel": "Cancelar",
   "create": "Criar",
   "close": "Fechar",

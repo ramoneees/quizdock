@@ -135,7 +135,7 @@
       "no_correct": "Uma enquete não tem resposta certa."
     },
     "prompt": {
-      "required": "Escreva a pergunta ou adicione uma imagem ou um áudio que a faça."
+      "required": "Escreva a pergunta ou adicione uma imagem ou um áudio que a formule."
     },
     "scoring": {
       "not_available": "Esta pontuação não se aplica a este tipo de pergunta."
@@ -145,7 +145,7 @@
     },
     "hint_empty": "Uma dica precisa de um texto ou de uma imagem.",
     "hint_two_visuals": "Uma dica mostra uma imagem ou um vídeo, não ambos.",
-    "hint_two_sounds": "O vídeo de uma dica traz o próprio som: nenhum outro som com ele."
+    "hint_two_sounds": "O vídeo de uma dica traz o próprio som: não adicione outro."
   },
   "validation": "Alguns campos são inválidos.",
   "internal": "Erro interno.",
@@ -153,7 +153,7 @@
   "host_seat": {
     "taken": "O lugar de anfitrião já está ocupado.",
     "manager_forbidden": "Um administrador não ocupa o lugar de anfitrião.",
-    "local_only": "Somente o modo local tem lugar de anfitrião.",
+    "local_only": "Somente o modo local tem um lugar de anfitrião.",
     "already_host": "Você já é um anfitrião: não há lugar a ocupar.",
     "locked": "O lugar de anfitrião está bloqueado: informe novamente a frase secreta neste dispositivo.",
     "not_holder": "Esse nome não ocupa o lugar: somente quem o ocupa pode fazer login novamente.",
@@ -181,17 +181,17 @@
     "two_sounds": "Um slide reproduz um áudio por vez: silencie o vídeo ou remova o áudio.",
     "background_conflict": "Um fundo é uma imagem ou um degradê, não ambos.",
     "empty": "O slide não mostra nada: adicione um título, um texto, uma imagem, um fundo ou um vídeo.",
-    "not_found": "Este slide não existe mais: foi excluído enquanto isso.",
+    "not_found": "Este slide não existe mais: foi excluído entretanto.",
     "incomplete_in_ready_quiz": "Este quiz está publicado: volte-o a rascunho para salvar um slide que não mostra nada.",
     "two_visuals": "Um slide mostra uma imagem ou um vídeo, não ambos."
   },
   "record": {
-    "not_found": "Este item não existe mais: foi excluído enquanto isso.",
+    "not_found": "Este item não existe mais: foi excluído entretanto.",
     "conflict": "Alguém salvou ao mesmo tempo. Tente novamente.",
     "invalid_reference": "Isto se refere a algo que não existe mais."
   },
   "mcp": {
-    "busy": "Uma importação já está em andamento. Aguarde ela terminar.",
+    "busy": "Uma importação já está em andamento. Aguarde até terminar.",
     "import_failed": "O quiz não pôde ser importado. Verifique os logs do servidor.",
     "rate_limit": "Muitas solicitações ao conector. Tente novamente em um minuto."
   },
@@ -220,7 +220,7 @@
   "setup": {
     "token_invalid": "Este token de configuração não é válido (errado, usado ou expirado): `qd setup.token` fornece um novo.",
     "session_invalid": "A sessão de configuração terminou: informe um novo token de configuração.",
-    "too_many_attempts": "Muitos tokens errados: espere um quarto de hora."
+    "too_many_attempts": "Muitos tokens errados: espere quinze minutos."
   },
   "request": {
     "too_large": "Grande demais para o servidor: a solicitação foi recusada (limite de tamanho)."
@@ -230,10 +230,10 @@
     "not_owner": "Somente o proprietário ou um administrador pode alterar este tema.",
     "in_use": "Este tema ainda é usado por quizzes ({{count}}): dê a eles outro tema primeiro.",
     "is_default": "Este é o tema padrão da instância: escolha outro padrão primeiro.",
-    "invalid_media": "Um arquivo deste tema está faltando ou não é do tipo que seu lugar exige.",
+    "invalid_media": "Um arquivo deste tema está faltando ou não é do tipo exigido.",
     "ref_one_of": "Escolha um tema incluído ou um tema da biblioteca, não ambos.",
     "icon_invalid": "Este arquivo não é um ícone SVG que possa ser lido.",
-    "icon_not_square": "Um ícone deve ser quadrado (seu viewBox tão largo quanto alto).",
+    "icon_not_square": "Um ícone deve ser quadrado (viewBox com a mesma largura e altura).",
     "icon_empty": "Este ícone não desenha forma alguma.",
     "icon_too_large": "Ícone grande demais (no máximo {{maxKb}} KB).",
     "font_invalid": "Este arquivo não é uma fonte WOFF2 completa.",

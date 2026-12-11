@@ -129,10 +129,10 @@
       "docs": "Convidar participantes, na Documentação"
     },
     "backToLive": "Voltar ao direto",
-    "restartMedia": "Reiniciar a multimédia do início",
+    "restartMedia": "Reiniciar o multimédia do início",
     "seekListening": "As respostas abrem quando o áudio termina: até lá, não pode ser movido.",
     "pauseListening": "Pausa o jogo enquanto o áudio está a ser ouvido.",
-    "mediaLoadingTitle": "A carregar a multimédia da pergunta",
+    "mediaLoadingTitle": "A carregar o multimédia da pergunta",
     "mediaLate": "Ainda a carregar: {{names}}",
     "startAnyway": "Começar de qualquer forma",
     "changeQuiz": "Mudar de quiz",
@@ -163,7 +163,7 @@
     "readyCount_many": "Prontos: {{ready}} / {{count}} participantes",
     "readyCount_other": "Prontos: {{ready}} / {{count}} participantes",
     "participantReady": "Pronto",
-    "participantLoading": "Pronto, a carregar a multimédia",
+    "participantLoading": "Pronto, a carregar o multimédia",
     "sounds": {
       "title": "Áudio do lobby",
       "hint": "A projeção reproduz tudo. “Quem ouve o áudio” indica que outros dispositivos também o reproduzem.",

@@ -324,7 +324,7 @@
     "slug": "Slug",
     "revision": "Revisão",
     "updatedAt": "Atualizado",
-    "holder": "Detentor",
+    "holder": "Titular",
     "claimedAt": "Resgatado",
     "expiresAt": "Expira",
     "why": "Motivo"
@@ -386,7 +386,7 @@
     "questions_one": "{{count}} pergunta",
     "questions_many": "{{count}} perguntas",
     "questions_other": "{{count}} perguntas",
-    "live": "Sendo jogado (PIN {{pin}})",
+    "live": "Em jogo (PIN {{pin}})",
     "unreachable": "O proprietário não consegue mais acessá-lo",
     "close": "Fechar",
     "columns": {
@@ -398,7 +398,7 @@
     "actions": {
       "quizzes_import": "Importar um quiz para uma conta",
       "samples_load": "Adicionar os quizzes de exemplo",
-      "sessions_purge": "Limpar sessões antigas",
+      "sessions_purge": "Purgar sessões antigas",
       "open": "Abrir",
       "export": "Exportar",
       "transfer": "Transferir",
@@ -556,7 +556,7 @@
       "oidcAdmin": "Com um provedor de identidade, o papel de administrador vem dele (ou de `qd user:set-role`)."
     },
     "content": {
-      "samples": "Uma conta (seu assunto — local:<name> no modo local — ou seu e-mail): os quizzes de exemplo vão para o banco dela."
+      "samples": "Uma conta (seu identificador — local:<name> no modo local — ou seu e-mail): os quizzes de exemplo vão para o banco dela."
     },
     "summary": {
       "set": "Definido de forma diferente do padrão",
@@ -628,7 +628,7 @@
       "stale": "Não foi possível ler novamente — números de {{ago}}",
       "games": "Jogos em andamento",
       "players": "Participantes conectados",
-      "none": "Nenhum jogo está sendo jogado agora.",
+      "none": "Nenhum jogo em andamento no momento.",
       "lobby_one": "{{count}} no lobby",
       "lobby_many": "{{count}} no lobby",
       "lobby_other": "{{count}} no lobby",
@@ -657,7 +657,7 @@
       "mediaDetail_one": "{{count}} arquivo",
       "mediaDetail_many": "{{count}} arquivos",
       "mediaDetail_other": "{{count}} arquivos",
-      "history": "Jogos jogados",
+      "history": "Jogos realizados",
       "lastGame": "o último terminou {{ago}}",
       "noGame": "nenhum ainda",
       "hosts_one": "{{count}} anfitrião",

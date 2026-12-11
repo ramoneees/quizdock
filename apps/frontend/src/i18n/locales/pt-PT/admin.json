@@ -200,7 +200,7 @@
     "GAME_MEDIA_WAIT_S": "Esperar por áudio e vídeos",
     "LIVE_MOTION": "Transições nos ecrãs em direto",
     "GAME_HOST_GRACE_MS": "Período de tolerância do anfitrião antes de sair",
-    "GAME_HOST_WINDOW_MS": "Caminho de regresso do anfitrião",
+    "GAME_HOST_WINDOW_MS": "Janela de regresso do anfitrião",
     "ADMIN_WEB_SCOPE": "O que a web pode alterar",
     "ADMIN_LOCK": "Definições nunca alteradas na web",
     "ADMIN_TOKEN": "Token de administração (modo local)",
@@ -256,10 +256,10 @@
       "list": "Auditoria"
     },
     "media": {
-      "upload": "Adicionar um multimédia ao da instância",
-      "promote": "Promover um ficheiro a multimédia da instância",
+      "upload": "Adicionar um multimédia à instância",
+      "promote": "Promover um ficheiro ao multimédia da instância",
       "credit": "Crédito de um multimédia",
-      "remove": "Retirar um multimédia do da instância",
+      "remove": "Retirar um multimédia da instância",
       "delete-file": "Eliminar um ficheiro",
       "sweep": "Limpar os multimédia"
     },
@@ -354,7 +354,7 @@
   "refusals": {
     "unknown_operation": "Operação desconhecida.",
     "forbidden": "Apenas administradores.",
-    "scope_read": "Somente leitura: ADMIN_WEB_SCOPE=read.",
+    "scope_read": "Apenas leitura: ADMIN_WEB_SCOPE=read.",
     "local_mode_token": "Modo local: é necessário o token de administração.",
     "locked": "Bloqueado por ADMIN_LOCK.",
     "critical": "Crítico: nunca a partir da web.",
@@ -365,7 +365,7 @@
     "conflict": "Conflito.",
     "timeout": "Demorou demasiado tempo.",
     "failed": "Falhou.",
-    "demo_read_only": "Demonstração pública: somente leitura."
+    "demo_read_only": "Demonstração pública: apenas leitura."
   },
   "quizzes": {
     "search": "Procurar um quiz",
@@ -386,7 +386,7 @@
     "questions_one": "{{count}} pergunta",
     "questions_many": "{{count}} perguntas",
     "questions_other": "{{count}} perguntas",
-    "live": "A ser jogado (PIN {{pin}})",
+    "live": "Em jogo (PIN {{pin}})",
     "unreachable": "O proprietário já não lhe pode aceder",
     "close": "Fechar",
     "columns": {
@@ -398,7 +398,7 @@
     "actions": {
       "quizzes_import": "Importar um quiz para uma conta",
       "samples_load": "Adicionar os quizzes de amostra",
-      "sessions_purge": "Expurgar sessões antigas",
+      "sessions_purge": "Purgar sessões antigas",
       "open": "Abrir",
       "export": "Exportar",
       "transfer": "Ceder",
@@ -539,7 +539,7 @@
         "title": "Não funcionou? As causas habituais",
         "network": "Não é a mesma rede: um endereço local (192.168…, 10…) só responde a telemóveis nessa rede — o Wi-Fi dos convidados é muitas vezes outra; em dados móveis nunca responde.",
         "isolation": "Convidados isolados: muitas redes Wi-Fi de convidados ou públicas impedem que os dispositivos se vejam uns aos outros. Usa o endereço público, ou uma rede sem isso.",
-        "firewall": "Uma firewall: a máquina pode recusar ligações à entrada na porta da aplicação.",
+        "firewall": "Uma firewall: a máquina pode recusar ligações na porta da aplicação.",
         "public": "Um endereço público precisa de um nome a apontar para a máquina e da porta aberta a partir da internet (ou de um proxy reverso) — e de https para os telemóveis instalarem a aplicação.",
         "docker": "Docker Desktop, uma rede em bridge: o contentor não consegue ver os endereços da própria máquina — define-os em HOST_LAN_IPS."
       },
@@ -556,7 +556,7 @@
       "oidcAdmin": "Com um fornecedor de identidade, o papel de administrador vem dele (ou de `qd user:set-role`)."
     },
     "content": {
-      "samples": "Uma conta (o seu assunto — local:<name> em modo local — ou o seu e-mail): os quizzes de amostra vão para o seu banco."
+      "samples": "Uma conta (o seu identificador — local:<name> em modo local — ou o seu e-mail): os quizzes de amostra vão para o seu banco."
     },
     "summary": {
       "set": "Definido de forma diferente da predefinição",
@@ -628,7 +628,7 @@
       "stale": "Não foi possível ler novamente — dados de {{ago}}",
       "games": "Jogos em curso",
       "players": "Participantes ligados",
-      "none": "Nenhum jogo está a ser jogado neste momento.",
+      "none": "Nenhum jogo em curso neste momento.",
       "lobby_one": "{{count}} no lobby",
       "lobby_many": "{{count}} no lobby",
       "lobby_other": "{{count}} no lobby",
@@ -657,7 +657,7 @@
       "mediaDetail_one": "{{count}} ficheiro",
       "mediaDetail_many": "{{count}} ficheiros",
       "mediaDetail_other": "{{count}} ficheiros",
-      "history": "Jogos jogados",
+      "history": "Jogos disputados",
       "lastGame": "o último terminou há {{ago}}",
       "noGame": "ainda nenhum",
       "hosts_one": "{{count}} anfitrião",
@@ -728,7 +728,7 @@
     "save": "Guardar",
     "seat": {
       "title": "Lugar de anfitrião",
-      "held": "Detido por {{name}}, desde {{since}}",
+      "held": "Ocupado por {{name}}, desde {{since}}",
       "free": "Livre: o próximo a reclamá-lo apresenta.",
       "release": "Libertar o lugar"
     }
@@ -827,7 +827,7 @@
     "APP_LOGO_URL_hint": "Um ficheiro logo.svg (ou .png…) na pasta branding/, ou um endereço https aqui.",
     "APP_FEEDBACK_URL": "Para onde apontam as ligações de comentários",
     "APP_FEEDBACK_URL_hint": "As ligações “Diz-nos” na página inicial; nenhum valor esconde-as.",
-    "logoDefault": "O da QuizDock, até a instância dar o seu.",
+    "logoDefault": "O do QuizDock, até a instância fornecer o seu.",
     "css": "O teu CSS",
     "cssHint": "Um branding/override.css é carregado em último lugar, para o que estas definições não cobrem."
   },

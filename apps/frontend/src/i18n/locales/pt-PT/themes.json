@@ -20,7 +20,7 @@
   "edit": "Editar",
   "duplicate": "Duplicar",
   "export": "Exportar",
-  "makeDefault": "Torná-lo a predefinição da instância",
+  "makeDefault": "Definir como predefinição da instância",
   "delete": "Eliminar",
   "more": "Mais para {{name}}",
   "cannotDelete": {

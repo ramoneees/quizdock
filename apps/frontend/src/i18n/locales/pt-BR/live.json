@@ -22,7 +22,7 @@
     "captureHint": "ⓘ Os participantes serão avisados no início. Mantém os detalhes das respostas de cada participante para acompanhamento individual.",
     "keepsNothingHint": "ⓘ Quiz de outro anfitrião, apresentado como está: nada dele é mantido.",
     "trackingLabel": "Acompanhamento personalizado",
-    "trackingHint": "ⓘ Ligado, os resultados são registrados na conta de cada participante (classificação arquivada, histórico). Desativado, nenhum resultado individual é registrado — apenas os resultados gerais do grupo. O jogo ao vivo não é afetado.",
+    "trackingHint": "ⓘ Ativado, os resultados são registrados na conta de cada participante (classificação arquivada, histórico). Desativado, nenhum resultado individual é registrado — apenas os resultados gerais do grupo. O jogo ao vivo não é afetado.",
     "trackingOpenAccessHint": "ⓘ Indisponível no acesso aberto: os participantes não têm conta, nada individual é registrado.",
     "ownNameLabel": "Deixar os participantes escolherem o nome exibido",
     "ownNameHint": "ⓘ Desativado, o nome exibido vem da conta deles. De qualquer forma, os resultados permanecem vinculados a ela — um nome escolhido não é anonimato.",
